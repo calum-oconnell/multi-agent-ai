@@ -1,0 +1,56 @@
+# Local AI Deployment with Ollama
+
+## Overview
+
+Ollama is used to run language models locally on the Acer Nitro V15.
+
+This allows AI inference without relying on external model APIs.
+
+## Installed Models
+
+| Model | Size | Role |
+
+| DeepSeek R1 | 7B | Planning and reasoning |
+| Qwen2.5-Coder | 7B | Code generation |
+| Qwen3 | 8B | Code review |
+
+## Installation
+
+Ollama was installed on Omarchy Linux.
+
+Models can be downloaded using:
+
+    ollama pull deepseek-r1:7b
+    ollama pull qwen2.5-coder:7b
+    ollama pull qwen3:8b
+
+## Useful Commands
+
+List installed models:
+
+    ollama list
+
+Run a model:
+
+    ollama run qwen3:8b
+
+Display running models:
+
+    ollama ps
+
+Display model information:
+
+    ollama show qwen3:8b
+
+## Local Inference
+
+Models run locally through Ollama.
+
+Once downloaded, they can be used without an internet connection.
+
+## Future Development
+
+- Experiment with additional models.
+- Improve model selection.
+- Optimise GPU utilisation.
+- Expand multi-agent capabilities.

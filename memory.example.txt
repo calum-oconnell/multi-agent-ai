@@ -1,0 +1,47 @@
+PROJECT MEMORY
+
+PROJECT GOAL:
+- Build a local multi-agent AI development system.
+- Support multiple programming languages.
+- Run locally through Ollama.
+
+GENERAL INSTRUCTIONS:
+- Keep responses concise.
+- Prefer simple, readable solutions.
+- Avoid unnecessary complexity.
+- Explain important decisions briefly.
+
+AGENT ROLES:
+- DeepSeek R1: Planning and task breakdown.
+- Qwen2.5-Coder: Code generation and corrections.
+- Qwen3: Code review and quality assurance.
+
+LANGUAGE SUPPORT:
+- Language-agnostic architecture.
+- Support Python, HTML, CSS, JavaScript, Rust,
+  C, C++, C#, GDScript, PowerShell, Bash, SQL
+  and other languages.
+
+WORKFLOW:
+- DeepSeek creates a plan when required.
+- Coder generates the implementation.
+- Reviewer checks the implementation.
+- Reviewer provides feedback to the coder.
+- Correction attempts depend on complexity mode.
+
+COMPLEXITY:
+- Low: Direct generation without planning or review.
+- Medium: Up to 1 review attempt.
+- High: Up to 3 review attempts.
+- Maximum: Up to 5 review attempts.
+
+SAFETY:
+- Do not execute generated code without permission.
+- Do not modify files without permission.
+
+FUTURE DEVELOPMENT:
+- Controlled filesystem access.
+- Terminal command execution.
+- Automated testing.
+- Language-specific validation.
+- Improved persistent memory.
